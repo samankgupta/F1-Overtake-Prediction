@@ -1,4 +1,4 @@
-## Samank Gupta
+## [Samank Gupta](https://github.com/samankgupta)
 
 # F1 Overtake Prediction 🏎️
 
@@ -36,6 +36,12 @@ The project uses processed F1 telemetry and race data. Each row contains:
 ### Classification Model
 
 - Fully-connected neural network with dense layers, dropout, and batch normalization.
+
+
+## Files
+
+- `F1_Overtake.ipynb` - python notebook.
+- `f1_master_overtake_data.csv` - master dataset generated using [FastF1 API](https://docs.fastf1.dev/index.html).
 
 
 ## Usage
